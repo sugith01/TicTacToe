@@ -25,7 +25,7 @@ class Tic_Tac_Toe {
                     board[row][col] = player;
                     Gameover = won(board, player);
                     if(Gameover) {
-                        System.out.print("player "+ player +" has won ");
+                        System.out.println("player "+ player +" has won ");
                     } else {
                         if(player == 'X') {
                             player  = 'O';
@@ -36,8 +36,11 @@ class Tic_Tac_Toe {
                 } else {
                     System.out.println("Invalid Move!: Try Again");
                 }
+               
             }
-        } catch(Exception e) {
+             printBoard(board);
+        } 
+        catch(Exception e) {
             System.out.println(e);
         }
     }
