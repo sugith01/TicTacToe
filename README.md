@@ -19,24 +19,30 @@ The game ends when one player wins or the board is full.
 ---
 
 ## ✅ Example Output
-1. |  |  |
-   |  |  |
-   |  |  |
-   player X enter : 1
-   4
-2.   |  |  |
-   X |  |  |
-     |  |  |
-    player O enter : 2
-    1
-4.  |  |  |
-  X |  |  |
-    |O |  |
+```
+ |  |  
+ |  |  
+ |  |  
+player X enter : 1
+4
+
+ |  |  
+X |  |  
+  |  |  
+player O enter : 2
+1
+
+ |  |  
+X |  |  
+  |O |  
 player X enter :
-5.player X has won
-  X |O |  |
-    |X |  |
-    |O |X |
+5
+player X has won
+
+ X |O |  
+   |X |  
+   |O |X
+```
 
 
 ---
