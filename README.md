@@ -26,13 +26,13 @@ The game ends when one player wins or the board is full.
 player X enter : 1
 4
 
- |  |  
+  |  |  
 X |  |  
   |  |  
 player O enter : 2
 1
 
- |  |  
+  |  |  
 X |  |  
   |O |  
 player X enter :
